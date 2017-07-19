@@ -1,4 +1,3 @@
-(J's process)
 1. If needed, convert files to jpegs.
 2. Move the related images to our s3 bucket (ask J for its name). The command to sync your local folder to aws will be something like: aws s3 sync hascup/jpgs s3://OURBUCKET/YOUR_FOLDER
 3. Open the spreadsheet in OpenRefine. Update the file name column to point at the bucket. Formula looks like: 	'https://s3.amazonaws.com/OURS3BUCKET/YOURPROJECTFOLDER/'+smartSplit(value,".")[0]+'.jpg' The extension transform is needed only if you converted tiffs to jpegs.
