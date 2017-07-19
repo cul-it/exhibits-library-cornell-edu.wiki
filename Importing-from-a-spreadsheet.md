@@ -7,5 +7,6 @@
 6. In your exhibit dashboard go to items, then click add items, then select upload multiple items.
 7. Click download template.
 8. The column titles indicate what the columns in your spreadsheet need to be. Go back to your spreadsheet in OpenRefine and update your column headers to match the template.
+9. After your columns are name correctly you can upload your spreadsheet on the add multiple items tab and start ingesting!
 
 
