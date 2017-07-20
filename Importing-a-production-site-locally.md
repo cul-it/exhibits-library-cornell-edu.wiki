@@ -6,3 +6,6 @@
 * in your new exhibit, go to general and then the import data tab
 * choose the data file and then click import data
 * let it index your new exhibit data
+
+tips:
+* local IIIF can be slow, don't worry if it take a bit for the items to load on the show page
