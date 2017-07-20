@@ -1,4 +1,4 @@
-* start app and local!!! solr
+* start app and local!!! solr - it is really important to use your local solr and not prod or dev. see this repos readme for instructions.
 * on prod, go to exhibit dashboard and then general
 * choose the export data tab
 * click export data and download the json file
