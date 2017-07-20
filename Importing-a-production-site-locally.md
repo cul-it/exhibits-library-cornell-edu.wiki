@@ -1,0 +1,8 @@
+* start app and local!!! solr
+* on prod, go to exhibit dashboard and then general
+* choose the export data tab
+* click export data and download the json file
+* locally, create an exhibit, giving it the same name
+* in your new exhibit, go to general and then the import data tab
+* choose the data file and then click import data
+* let it index your new exhibit data
