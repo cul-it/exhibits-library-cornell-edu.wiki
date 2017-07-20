@@ -9,3 +9,4 @@
 
 tips:
 * local IIIF can be slow, don't worry if it take a bit for the items to load on the show page
+* large exhibits can take a LONG time to import
