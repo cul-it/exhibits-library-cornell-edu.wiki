@@ -1,4 +1,4 @@
-If you want are working on an upgrade and want to compare your custom app to the out of the box app, follow these steps for spinning up a 'vanilla' spotlight:
+If you are working on an upgrade and want to compare your custom app to the out of the box app, follow these steps for spinning up a 'vanilla' spotlight:
 
 1. Clone repo (in a new directory)
 2. Run `solr_wrapper` in one terminal
