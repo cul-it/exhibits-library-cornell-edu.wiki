@@ -5,4 +5,4 @@ If you are working on an upgrade and want to compare your custom app to the out 
 3. `bundle exec rake engine_cart:generate`
 4. `cd .internal_test_app` then `rails s`
 
-h/t CV at Stanford.
+Gotcha: I had to change the blacklight-core name to blacklight-core2 so that it didn't conflict with the core i was using for my main development.
